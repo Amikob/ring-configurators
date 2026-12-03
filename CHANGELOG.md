@@ -2,6 +2,13 @@
 
 All changes to the Next Diamonds ring configurators. Newest first.
 
+## 2026-12-03 - ND1073, ND1074 and ND1075 added (new-editor configurators)
+
+- New pages `nd1073/`, `nd1074/`, `nd1075/` (+ private client links `nd1073-4j82uhjq2d/`, `nd1074-9n0vf3nsbe/`, `nd1075-gihrohx2yj/`) for Anton's three new two-tone sets: 8 shapes (Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Pear, Heart), North-South only, 40 rings each. Carats 3, 4, 5, 6, 8 (ND1073, ND1074) and 3, 4, 5, 6, 7 (ND1075). Built from the ND1072 page code, so pear and heart rings lie with the point up (same lying pose as every other page). Head gold = Metal 02, shank gold = Metal 01, opens on Oval 3 ct.
+- Rings load from the new iJewel configurators `WhTmMt8UQ9ON7fpdLwNZMw` (ND1073), `Gt9UKpxUSYa7_WM_7fK9QQ` (ND1074) and `fLNPzTJTTTCgRFEucKvUnw` (ND1075): 40/40 files each, public, Try-On on. Published GLBs checked against the source 3dm files (slot names, materials, size). Try-On fit read back from iJewel: model size 0.057735999944336154, X 90 (ND1075 is X 92.2, left as is on purpose), position 0.
+- Source note: ND1075 6 ct Round had its head on Metal 01 and no Metal 02; moved to Metal 02 in the box copy before upload.
+- `configurators.json`: three new entries (`nd1073`, `nd1074`, `nd1075`, each with `sku`), status `new`. Added `tests/nd1073.check.mjs`, `nd1074.check.mjs`, `nd1075.check.mjs`.
+
 ## 2026-11-26 - ND1063 added (new-editor configurator TuAfyxGdQvmvHmO7J_KXeg)
 
 - New page `nd1063/` (+ private client link `nd1063-21z12b0qvc/`) for Anton's ND1063 (bezel solitaire, split shank): 8 shapes (Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Old Cut Cushion, Marquise, Pear) with East-West versions of all but Round = 75 rings at 2, 3, 5, 6, 7 ct (the set has no 4 ct). Built from the ND1062 page; head gold = Metal 01, shank gold = Metal 02, Gem 01 mapped to the diamond material, opens on Oval 3 ct (North-South).

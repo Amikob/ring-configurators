@@ -1690,6 +1690,96 @@
       ],
       "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_east_west_5b80928e78.png?h=ijewel3d.com",
       "status": "new"
+    },
+    {
+      "id": "nd1073",
+      "name": "ND1073",
+      "sku": "ND1073",
+      "path": "nd1073/",
+      "ijewelProjectId": "WhTmMt8UQ9ON7fpdLwNZMw",
+      "shapes": [
+        "Round",
+        "Oval",
+        "Elongated Cushion",
+        "Elongated Radiant",
+        "Emerald",
+        "Marquise",
+        "Pear",
+        "Heart"
+      ],
+      "carats": [
+        3,
+        8
+      ],
+      "rings": 40,
+      "bands": null,
+      "eastWest": false,
+      "metalZones": [
+        "Head",
+        "Shank"
+      ],
+      "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_3639e3275b.png?h=ijewel3d.com",
+      "status": "new"
+    },
+    {
+      "id": "nd1074",
+      "name": "ND1074",
+      "sku": "ND1074",
+      "path": "nd1074/",
+      "ijewelProjectId": "Gt9UKpxUSYa7_WM_7fK9QQ",
+      "shapes": [
+        "Round",
+        "Oval",
+        "Elongated Cushion",
+        "Elongated Radiant",
+        "Emerald",
+        "Marquise",
+        "Pear",
+        "Heart"
+      ],
+      "carats": [
+        3,
+        8
+      ],
+      "rings": 40,
+      "bands": null,
+      "eastWest": false,
+      "metalZones": [
+        "Head",
+        "Shank"
+      ],
+      "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_56142e4198.png?h=ijewel3d.com",
+      "status": "new"
+    },
+    {
+      "id": "nd1075",
+      "name": "ND1075",
+      "sku": "ND1075",
+      "path": "nd1075/",
+      "ijewelProjectId": "fLNPzTJTTTCgRFEucKvUnw",
+      "shapes": [
+        "Round",
+        "Oval",
+        "Elongated Cushion",
+        "Elongated Radiant",
+        "Emerald",
+        "Marquise",
+        "Pear",
+        "Heart"
+      ],
+      "carats": [
+        3,
+        7
+      ],
+      "rings": 40,
+      "bands": null,
+      "eastWest": false,
+      "metalZones": [
+        "Head",
+        "Shank"
+      ],
+      "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_99b6cc1639.png?h=ijewel3d.com",
+      "status": "new"
     }
   ]
 }
