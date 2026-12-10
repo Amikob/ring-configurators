@@ -1780,6 +1780,66 @@
       ],
       "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_99b6cc1639.png?h=ijewel3d.com",
       "status": "new"
+    },
+    {
+      "id": "nd1080",
+      "name": "ND1080",
+      "sku": "ND1080",
+      "path": "nd1080/",
+      "ijewelProjectId": "fYCy9plgTF2HCozi4JSYcQ",
+      "shapes": [
+        "Round",
+        "Oval",
+        "Elongated Cushion",
+        "Elongated Radiant",
+        "Emerald",
+        "Marquise",
+        "Pear",
+        "Square Radiant"
+      ],
+      "carats": [
+        2,
+        6
+      ],
+      "rings": 40,
+      "bands": null,
+      "eastWest": false,
+      "metalZones": [
+        "Head",
+        "Shank"
+      ],
+      "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_07c6791d15.png?h=ijewel3d.com",
+      "status": "new"
+    },
+    {
+      "id": "nd1071",
+      "name": "ND1071",
+      "sku": "ND1071",
+      "path": "nd1071/",
+      "ijewelProjectId": "QMop7n_mS--I1uueCAlNvw",
+      "shapes": [
+        "Round",
+        "Oval",
+        "Elongated Cushion",
+        "Elongated Radiant",
+        "Emerald",
+        "Marquise",
+        "Pear",
+        "Asscher"
+      ],
+      "carats": [
+        2,
+        6
+      ],
+      "rings": 40,
+      "bands": null,
+      "eastWest": false,
+      "metalZones": [
+        "Head",
+        "Shank"
+      ],
+      "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_812ab690c6.png?h=ijewel3d.com",
+      "status": "new"
     }
   ]
 }

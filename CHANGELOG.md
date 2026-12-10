@@ -2,6 +2,13 @@
 
 All changes to the Next Diamonds ring configurators. Newest first.
 
+## 2026-12-10 - ND1071 and ND1080 added (new-editor configurators)
+
+- New pages `nd1071/` and `nd1080/` (+ private client links `nd1071-mu9go6nlrw/`, `nd1080-gcmftjulf9/`) for Anton's two new sets: 8 shapes, North-South only, 40 rings each, carats 2, 3, 4, 5, 6. ND1071 shapes: Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Pear, Asscher (pave band). ND1080 shapes: Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Pear, Square Radiant (plain band, halo head). Built from the ND1073 page code, so pear rings lie with the point up. Head gold = Metal 02, shank gold = Metal 01, opens on Oval 3 ct.
+- Rings load from the new iJewel configurators `QMop7n_mS--I1uueCAlNvw` (ND1071) and `fYCy9plgTF2HCozi4JSYcQ` (ND1080): 40/40 files each, public, Try-On on. Published GLBs checked against the source 3dm files (slot names, materials Gem 01/Gem 02/Metal 01/Metal 02, size); the ND1071 Oval 2 ct file was re-uploaded after its first GLB came out with merged default materials. Try-On fit read back from iJewel: model size 0.057735999944336154, X 90, position 0.
+- Source note: in Anton's files the ND1071 Elongated Cushion 3 ct and 4 ct share the same centre stone, and so do ND1080 Round 3 ct and 4 ct.
+- `configurators.json`: two new entries (`nd1071`, `nd1080`, each with `sku`), status `new`. Added `tests/nd1071.check.mjs` and `tests/nd1080.check.mjs`.
+
 ## 2026-12-03 - ND1073, ND1074 and ND1075 added (new-editor configurators)
 
 - New pages `nd1073/`, `nd1074/`, `nd1075/` (+ private client links `nd1073-4j82uhjq2d/`, `nd1074-9n0vf3nsbe/`, `nd1075-gihrohx2yj/`) for Anton's three new two-tone sets: 8 shapes (Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Pear, Heart), North-South only, 40 rings each. Carats 3, 4, 5, 6, 8 (ND1073, ND1074) and 3, 4, 5, 6, 7 (ND1075). Built from the ND1072 page code, so pear and heart rings lie with the point up (same lying pose as every other page). Head gold = Metal 02, shank gold = Metal 01, opens on Oval 3 ct.
