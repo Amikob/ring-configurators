@@ -2,6 +2,12 @@
 
 All changes to the Next Diamonds ring configurators. Newest first.
 
+## 2026-12-15 - ND195 and Elaine Larranaga added (new-editor configurators)
+
+- New pages `nd195/` and `elaine-larranaga/` (+ private client links `nd195-gr3jcuvytd/`, `elaine-larranaga-stac0d77gd/`) for two new Anton sets, 40 rings each, North-South only. ND195 (Rachnykum): Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Pear, Square Cushion at 1, 2, 3, 4, 5 ct. Elaine Larranaga (pave band with side stones; no model number yet): Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Old Cut Cushion, Square Radiant at 2, 3, 4, 5, 6 ct. Built from the ND1073 page code, so ND195 pears lie with the point up. Head gold = Metal 02, shank gold = Metal 01, opens on Oval 3 ct.
+- Rings load from the new iJewel configurators `Dn7kpUIFSMKbh8B7R29dpQ` (ND195) and `L94YujmiRFCBh_h8acGS_w` (Elaine Larranaga): 40/40 files each, public, Try-On on. Published GLBs checked against the source 3dm files (slot names, materials, size): Gem 01/02 + Metal 01/02 for ND195; Gem 01-04 + Metal 01/02 for Elaine (the 6 ct Round has no Gem 03 in Anton's file). Try-On fit read back from iJewel: model size 0.057735999944336154, X 90, position 0.
+- `configurators.json`: two new entries (`nd195` with sku ND195, `elaine-larranaga` with name and sku "Elaine Larranaga"), status `new`. Added `tests/nd195.check.mjs` and `tests/elaine-larranaga.check.mjs`. The page maps Gem 01-04 to the diamond material for Elaine.
+
 ## 2026-12-10 - ND1071 and ND1080 added (new-editor configurators)
 
 - New pages `nd1071/` and `nd1080/` (+ private client links `nd1071-mu9go6nlrw/`, `nd1080-gcmftjulf9/`) for Anton's two new sets: 8 shapes, North-South only, 40 rings each, carats 2, 3, 4, 5, 6. ND1071 shapes: Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Pear, Asscher (pave band). ND1080 shapes: Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Pear, Square Radiant (plain band, halo head). Built from the ND1073 page code, so pear rings lie with the point up. Head gold = Metal 02, shank gold = Metal 01, opens on Oval 3 ct.

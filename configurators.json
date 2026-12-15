@@ -1840,6 +1840,66 @@
       ],
       "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_812ab690c6.png?h=ijewel3d.com",
       "status": "new"
+    },
+    {
+      "id": "nd195",
+      "name": "ND195",
+      "sku": "ND195",
+      "path": "nd195/",
+      "ijewelProjectId": "Dn7kpUIFSMKbh8B7R29dpQ",
+      "shapes": [
+        "Round",
+        "Oval",
+        "Elongated Cushion",
+        "Elongated Radiant",
+        "Emerald",
+        "Marquise",
+        "Pear",
+        "Square Cushion"
+      ],
+      "carats": [
+        1,
+        5
+      ],
+      "rings": 40,
+      "bands": null,
+      "eastWest": false,
+      "metalZones": [
+        "Head",
+        "Shank"
+      ],
+      "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_0080d59944.png?h=ijewel3d.com",
+      "status": "new"
+    },
+    {
+      "id": "elaine-larranaga",
+      "name": "Elaine Larranaga",
+      "sku": "Elaine Larranaga",
+      "path": "elaine-larranaga/",
+      "ijewelProjectId": "L94YujmiRFCBh_h8acGS_w",
+      "shapes": [
+        "Round",
+        "Oval",
+        "Elongated Cushion",
+        "Elongated Radiant",
+        "Emerald",
+        "Marquise",
+        "Old Cut Cushion",
+        "Square Radiant"
+      ],
+      "carats": [
+        2,
+        6
+      ],
+      "rings": 40,
+      "bands": null,
+      "eastWest": false,
+      "metalZones": [
+        "Head",
+        "Shank"
+      ],
+      "thumbnail": "https://amikob.ijewel3d.com/files/3_ct_oval_652fc13d5e.png?h=ijewel3d.com",
+      "status": "new"
     }
   ]
 }
