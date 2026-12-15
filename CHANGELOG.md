@@ -2,6 +2,11 @@
 
 All changes to the Next Diamonds ring configurators. Newest first.
 
+## 2026-12-15 - Elaine Larranaga: side stones no longer black, dropdown label
+
+- Elaine Larranaga: the small round side stones in the shank channel (Gem 04) rendered black and metallic. Cause: in the published GLB each Gem 04 mesh holds 4 separate stones (one row per shank side), and the WebGI Diamond plugin captures a single refraction map per mesh from the mesh centre, which for a row of stones lies between them. The Elaine page (`elaine-larranaga/diamond-cuts.js`) now splits every multi-stone diamond mesh into one mesh per stone before preparing the diamond maps, so each stone gets its own. Page-local: no other ring changed. Applies to all 40 rings on the public and private Elaine pages (6 ct Round, which has no Gem 03, included).
+- `shared/ring-switcher.js`: dropdown shows `name (sku)` only when the sku differs from the name, so Elaine shows "Elaine Larranaga" instead of "Elaine Larranaga (Elaine Larranaga)". Same cosmetic effect on the other entries where name equals sku (e.g. "ND1073"). `configurators.json` unchanged.
+
 ## 2026-12-15 - ND195 and Elaine Larranaga added (new-editor configurators)
 
 - New pages `nd195/` and `elaine-larranaga/` (+ private client links `nd195-gr3jcuvytd/`, `elaine-larranaga-stac0d77gd/`) for two new Anton sets, 40 rings each, North-South only. ND195 (Rachnykum): Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Pear, Square Cushion at 1, 2, 3, 4, 5 ct. Elaine Larranaga (pave band with side stones; no model number yet): Round, Oval, Elongated Cushion, Elongated Radiant, Emerald, Marquise, Old Cut Cushion, Square Radiant at 2, 3, 4, 5, 6 ct. Built from the ND1073 page code, so ND195 pears lie with the point up. Head gold = Metal 02, shank gold = Metal 01, opens on Oval 3 ct.

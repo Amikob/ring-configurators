@@ -24,7 +24,8 @@
   for (const item of list) {
     const option = document.createElement('option');
     option.value = item.path;
-    option.textContent = item.sku ? `${item.name} (${item.sku})` : item.name;
+    // Show the SKU only when it adds something (name == sku would read 'Elaine Larranaga (Elaine Larranaga)').
+    option.textContent = item.sku && String(item.sku).trim().toLowerCase() !== String(item.name).trim().toLowerCase() ? `${item.name} (${item.sku})` : item.name;
     option.selected = item.id === current;
     select.append(option);
   }

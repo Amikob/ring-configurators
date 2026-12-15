@@ -1,5 +1,5 @@
 import { SHAPES, CARATS, available, EAST_WEST, COLORS, label, createCatalog, resolveSelection, parseRing } from './catalog.js?v=elaine-larranaga-1';
-import { refreshDiamondCuts, releaseDiamondCuts } from './diamond-cuts.js?v=elaine-larranaga-1';
+import { refreshDiamondCuts, releaseDiamondCuts } from './diamond-cuts.js?v=elaine-larranaga-2';
 import { renderProfile, applyRenderProfile } from './render-profile.js?v=elaine-larranaga-1';
 import { needsModelTransition, fadeViewer, paintViewer } from './viewer-transition.js?v=nofade-1';
 import { beginSceneUpdate, refreshSceneShadows, whenGemsShaded } from './scene-refresh.js?v=hold-6';
