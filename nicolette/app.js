@@ -1,5 +1,7 @@
 import { SHAPES, CARATS, available, EAST_WEST, COLORS, label, createCatalog, resolveSelection, parseRing } from './catalog.js?v=nicolette-1';
 import { refreshDiamondCuts, releaseDiamondCuts } from './diamond-cuts.js?v=nicolette-1';
+import { applyEngraving, orientEngraving } from '../shared/engraving.js?v=1';
+const ENGRAVING_LOGO = { url: '../shared/engraving-logo.svg?v=1', shank: () => groups.ringGold?.uuid, heightOfBand: 0.2, maxArcOfBand: 3.2 };
 import { renderProfile, applyRenderProfile } from './render-profile.js?v=nicolette-1';
 import { needsModelTransition, fadeViewer, paintViewer } from './viewer-transition.js?v=nofade-1';
 import { beginSceneUpdate, refreshSceneShadows, whenGemsShaded } from './scene-refresh.js?v=hold-6';
@@ -190,7 +192,9 @@ async function drain() {
         refreshDiamondCuts(viewer, profile);
         capturesReleased = false;
       }
+      try { await applyEngraving(viewer, ENGRAVING_LOGO); } catch (error) { console.warn('Logo engraving skipped', error); }
       if (target.pose === 'flat' && ringPose.current !== 'flat') ringPose.apply('flat', { tipUp: ['pear', 'heart'].includes(target.shape) && target.orientation !== 'ew' });
+      if (target.pose === 'flat') { try { orientEngraving(viewer); } catch (error) { console.warn('Logo engraving orientation skipped', error); } }
       if (ringChanged) {
         modelResources?.endLoad();
         if (!liveSwap) modelResources?.cleanup();
