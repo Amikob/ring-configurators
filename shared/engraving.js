@@ -53,7 +53,9 @@ function shankMeshes(W, root, shank) {
   const groups = [...byName.values()].map(g => { const v = g.box.getSize(new W.Vector3()), e = [v.x, v.y, v.z].sort((a, b) => b - a); return { ...g, e }; });
   if (!groups.length) return [];
   const big = Math.max(...groups.map(g => g.e[0]));
-  const bandLike = groups.filter(g => g.e[1] >= big * 0.75 && g.e[1] >= g.e[0] * 0.8);
+  let bandLike = groups.filter(g => g.e[1] >= big * 0.75 && g.e[1] >= g.e[0] * 0.8);
+  // Shank and head cast as one mesh (tall head, e.g. ND801, Orianna): the band is slightly less square overall.
+  if (!bandLike.length) bandLike = groups.filter(g => g.e[1] >= big * 0.75 && g.e[1] >= g.e[0] * 0.7);
   const wanted = bandLike.filter(g => tests.some(t => t(g.name)));
   const pick = wanted.length ? wanted : bandLike.sort((a, b) => b.e[0] * b.e[1] - a.e[0] * a.e[1]).slice(0, 1);
   return pick.flatMap(g => g.meshes).sort((a, b) => b.geometry.attributes.position.count - a.geometry.attributes.position.count);
