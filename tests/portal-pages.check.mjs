@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 // Portal list and page folders must agree (live clean 2026-10-26): every listed page exists, every page folder is listed
 // except the unlisted test/pilot pages in UNLISTED, and no page imports code from another page's folder.
-const UNLISTED = new Set(['erica-selfhost', 'lacey-cfg', 'nd336-morph', 'noya-morph', 'noya-selfhost']);
+const UNLISTED = new Set(['erica-selfhost', 'lacey-cfg', 'nd336-morph', 'noya-morph', 'noya-selfhost', 'elaine-larranaga-engrave-preview', 'elaine-larranaga-engrave-preview-2']);
 const root = new URL('../', import.meta.url);
 const cfg = JSON.parse(fs.readFileSync(new URL('configurators.json', root), 'utf8')).configurators;
 const ids = cfg.map(c => c.id);
