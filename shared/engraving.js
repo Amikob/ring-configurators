@@ -57,6 +57,8 @@ function shankMeshes(W, root, shank) {
   // Shank and head cast as one mesh (tall head, e.g. ND801, Orianna): the band is slightly less square overall.
   if (!bandLike.length) bandLike = groups.filter(g => g.e[1] >= big * 0.75 && g.e[1] >= g.e[0] * 0.7);
   const wanted = bandLike.filter(g => tests.some(t => t(g.name)));
+  // The page's own shank layer, if band-like at the looser 0.7 ratio (bn635: split shank Metal 03 = 0.797, pave Metal 01 passed 0.8).
+  if (!wanted.length) wanted.push(...groups.filter(g => tests.some(t => t(g.name)) && g.e[1] >= big * 0.75 && g.e[1] >= g.e[0] * 0.7));
   const pick = wanted.length ? wanted : bandLike.sort((a, b) => b.e[0] * b.e[1] - a.e[0] * a.e[1]).slice(0, 1);
   return pick.flatMap(g => g.meshes).sort((a, b) => b.geometry.attributes.position.count - a.geometry.attributes.position.count);
 }
