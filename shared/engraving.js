@@ -132,13 +132,14 @@ function measureFromInside(W, frame, shanks, head) {
   if (Math.abs(radius - dBottom) > dBottom * 0.03) radius = dBottom; // seam in the middle: use the sampled row
   // Domed (comfort-fit) inside: the surface at the band middle is nearer than the sampled row; never sit behind it.
   const hitMid = cast(mid, down);
-  if (hitMid != null && hitMid < radius * 0.99 && hitMid > radius * 0.85) radius = hitMid;
+  let domed = false;
+  if (hitMid != null && hitMid < radius * 0.99 && hitMid > radius * 0.85) { radius = hitMid; domed = true; }
   const ratio = radius / size[sideAxis];
   if (!(ratio > 0.3 && ratio < 0.56) || !(hi > lo)) throw new Error('engraving: implausible inner circle ' + ratio.toFixed(2));
   const worldAlong = along.clone().transformDirection(frame.matrixWorld);
   const key = ['x', 'y', 'z'].reduce((a, b) => Math.abs(worldAlong[a]) >= Math.abs(worldAlong[b]) ? a : b);
   if (worldAlong[key] < 0) along.negate();
-  return { centre: mid, up, side, along, radius, width: hi - lo, mark: null, method: 'inside' };
+  return { centre: mid, up, side, along, radius, width: hi - lo, mark: null, method: 'inside', domed };
 }
 function measure(W, frame, shanks, head, avoidMarks) {
   let m;
@@ -262,7 +263,7 @@ function measureFromBelow(W, frame, shanks, head, avoidMarks) {
 
 function patchGeometry(W, m, arc, height) {
   // Cylindrical strip of the inner radius (slightly inside so it never z-fights), centred on the bottom.
-  const r = m.radius * 0.996, theta = arc / r, seg = Math.max(24, Math.ceil(theta * 120)), rows = 2;
+  const r = m.radius * (m.domed ? 0.982 : 0.996), theta = arc / r, seg = Math.max(24, Math.ceil(theta * 120)), rows = 2;
   const positions = [], uvs = [], normals = [], index = [];
   const right = new W.Vector3().crossVectors(m.along, m.up);
   for (let j = 0; j <= rows; j++) for (let i = 0; i <= seg; i++) {
