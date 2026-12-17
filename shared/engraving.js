@@ -369,8 +369,7 @@ export function focusEngraving(viewer) {
   // along world up would put the camera straight above the ring (outside it); lift along the finger axis instead.
   const Y = new W.Vector3(0, 1, 0), A = new W.Vector3(...at.along);
   const lift = Math.abs(N.dot(Y)) > 0.7 ? A.clone().multiplyScalar(-1) : Y;
-  const upright = Math.abs(N.dot(Y)) > 0.7;
-  const pos = C.clone().addScaledVector(N, at.radius * (upright ? 1.0 : 1.25)).addScaledVector(lift, at.radius * (upright ? 0.55 : 1.15));
+  const pos = C.clone().addScaledVector(N, at.radius * (Math.abs(N.dot(Y)) > 0.7 ? 0.9 : 1.25)).addScaledVector(lift, at.radius * 1.15);
   c.getControls()?.stopDamping?.();
   c.setCameraOptions({ position: pos.toArray(), target: C.toArray(), fov: 30 });
   viewer.setDirty?.();
