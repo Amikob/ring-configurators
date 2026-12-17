@@ -130,6 +130,9 @@ function measureFromInside(W, frame, shanks, head) {
   const mid = ringCentre.clone(); mid[axis] = (lo + hi) / 2;
   let radius = cast(mid, down) ?? dBottom;
   if (Math.abs(radius - dBottom) > dBottom * 0.03) radius = dBottom; // seam in the middle: use the sampled row
+  // Domed (comfort-fit) inside: the surface at the band middle is nearer than the sampled row; never sit behind it.
+  const hitMid = cast(mid, down);
+  if (hitMid != null && hitMid < radius * 0.99 && hitMid > radius * 0.85) radius = hitMid;
   const ratio = radius / size[sideAxis];
   if (!(ratio > 0.3 && ratio < 0.56) || !(hi > lo)) throw new Error('engraving: implausible inner circle ' + ratio.toFixed(2));
   const worldAlong = along.clone().transformDirection(frame.matrixWorld);
